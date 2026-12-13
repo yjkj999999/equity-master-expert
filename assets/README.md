@@ -83,4 +83,4 @@ python3 scripts/search_index.py --full "查账征收"
 | 2.0.0 | 2026-12-13 | 节税专题深度增强：新增 `节税案例正文50例.txt` 证据底稿、《股权节税实战手册_CFO版.pdf》（27页）、《股权节税实战_CFO汇报.pptx》（14页） |
 | 1.0.0 | 2026-12-13 | 首发建库：86 份资料 / 约 1030 万字语料，全量索引 + 摘要卡片 + 检索数据库 |
 
-**作者**：王东杰 · WANG DONG JIE（@yjkj999999）· 上海三文投资集团 CFO · GitHub: https://github.com/yjkj999999
+**作者**：王东杰 · WANG DONG JIE（@yjkj999999）· 上海三问投资控股集团有限公司 CFO · GitHub: https://github.com/yjkj999999
